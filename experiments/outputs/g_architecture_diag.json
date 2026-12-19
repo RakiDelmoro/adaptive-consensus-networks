@@ -1,0 +1,263 @@
+{
+  "device": "cuda",
+  "config": {
+    "K": 20,
+    "K_eval": 100,
+    "T": 5,
+    "objective_mode": "lasso",
+    "l1_weight": 0.00634,
+    "d": 16,
+    "k": 8,
+    "batch": 32,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "input": "synthetic uniform [0,1] patches (no MNIST data directory present)",
+  "per_seed": [
+    {
+      "seed": 0,
+      "records": {
+        "1": {
+          "zero_fraction_exact": 0.04105548469387755,
+          "near_zero_fraction_lt_1e-12": 0.04105548469387755,
+          "zero_entries": 1030,
+          "near_zero_entries": 1030,
+          "total_entries": 25088,
+          "min_nonzero_abs": 3.7299469113349915e-06,
+          "mean_abs_x": 0.046883512288331985
+        },
+        "2": {
+          "zero_fraction_exact": 0.061463647959183666,
+          "near_zero_fraction_lt_1e-12": 0.061463647959183666,
+          "zero_entries": 1542,
+          "near_zero_entries": 1542,
+          "total_entries": 25088,
+          "min_nonzero_abs": 5.617737770080566e-06,
+          "mean_abs_x": 0.04176905006170273
+        },
+        "5": {
+          "zero_fraction_exact": 0.05353156887755102,
+          "near_zero_fraction_lt_1e-12": 0.05353156887755102,
+          "zero_entries": 1343,
+          "near_zero_entries": 1343,
+          "total_entries": 25088,
+          "min_nonzero_abs": 1.9152648746967316e-06,
+          "mean_abs_x": 0.04454026743769646
+        },
+        "10": {
+          "zero_fraction_exact": 0.03997927295918367,
+          "near_zero_fraction_lt_1e-12": 0.03997927295918367,
+          "zero_entries": 1003,
+          "near_zero_entries": 1003,
+          "total_entries": 25088,
+          "min_nonzero_abs": 1.5087425708770752e-06,
+          "mean_abs_x": 0.04563651978969574
+        },
+        "20": {
+          "zero_fraction_exact": 0.03443877551020408,
+          "near_zero_fraction_lt_1e-12": 0.03443877551020408,
+          "zero_entries": 864,
+          "near_zero_entries": 864,
+          "total_entries": 25088,
+          "min_nonzero_abs": 1.1869706213474274e-06,
+          "mean_abs_x": 0.04569171741604805
+        },
+        "50": {
+          "zero_fraction_exact": 0.033482142857142856,
+          "near_zero_fraction_lt_1e-12": 0.033482142857142856,
+          "zero_entries": 840,
+          "near_zero_entries": 840,
+          "total_entries": 25088,
+          "min_nonzero_abs": 4.976987838745117e-06,
+          "mean_abs_x": 0.045692652463912964
+        },
+        "100": {
+          "zero_fraction_exact": 0.0334422831632653,
+          "near_zero_fraction_lt_1e-12": 0.0334422831632653,
+          "zero_entries": 839,
+          "near_zero_entries": 839,
+          "total_entries": 25088,
+          "min_nonzero_abs": 1.3406388461589813e-06,
+          "mean_abs_x": 0.04569266736507416
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "records": {
+        "1": {
+          "zero_fraction_exact": 0.055604272959183666,
+          "near_zero_fraction_lt_1e-12": 0.055604272959183666,
+          "zero_entries": 1395,
+          "near_zero_entries": 1395,
+          "total_entries": 25088,
+          "min_nonzero_abs": 2.9569491744041443e-07,
+          "mean_abs_x": 0.053185753524303436
+        },
+        "2": {
+          "zero_fraction_exact": 0.05683992346938775,
+          "near_zero_fraction_lt_1e-12": 0.05683992346938775,
+          "zero_entries": 1426,
+          "near_zero_entries": 1426,
+          "total_entries": 25088,
+          "min_nonzero_abs": 1.9047874957323074e-06,
+          "mean_abs_x": 0.049151238054037094
+        },
+        "5": {
+          "zero_fraction_exact": 0.04205197704081632,
+          "near_zero_fraction_lt_1e-12": 0.04205197704081632,
+          "zero_entries": 1055,
+          "near_zero_entries": 1055,
+          "total_entries": 25088,
+          "min_nonzero_abs": 1.6763340681791306e-05,
+          "mean_abs_x": 0.05420433729887009
+        },
+        "10": {
+          "zero_fraction_exact": 0.03248565051020408,
+          "near_zero_fraction_lt_1e-12": 0.03248565051020408,
+          "zero_entries": 815,
+          "near_zero_entries": 815,
+          "total_entries": 25088,
+          "min_nonzero_abs": 5.103647708892822e-07,
+          "mean_abs_x": 0.0555659681558609
+        },
+        "20": {
+          "zero_fraction_exact": 0.02818080357142857,
+          "near_zero_fraction_lt_1e-12": 0.02818080357142857,
+          "zero_entries": 707,
+          "near_zero_entries": 707,
+          "total_entries": 25088,
+          "min_nonzero_abs": 1.0458752512931824e-06,
+          "mean_abs_x": 0.05562404915690422
+        },
+        "50": {
+          "zero_fraction_exact": 0.027184311224489794,
+          "near_zero_fraction_lt_1e-12": 0.027184311224489794,
+          "zero_entries": 682,
+          "near_zero_entries": 682,
+          "total_entries": 25088,
+          "min_nonzero_abs": 1.498498022556305e-06,
+          "mean_abs_x": 0.05562463030219078
+        },
+        "100": {
+          "zero_fraction_exact": 0.027184311224489794,
+          "near_zero_fraction_lt_1e-12": 0.027184311224489794,
+          "zero_entries": 682,
+          "near_zero_entries": 682,
+          "total_entries": 25088,
+          "min_nonzero_abs": 1.491280272603035e-06,
+          "mean_abs_x": 0.05562463775277138
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "records": {
+        "1": {
+          "zero_fraction_exact": 0.03842474489795918,
+          "near_zero_fraction_lt_1e-12": 0.03842474489795918,
+          "zero_entries": 964,
+          "near_zero_entries": 964,
+          "total_entries": 25088,
+          "min_nonzero_abs": 4.5495107769966125e-06,
+          "mean_abs_x": 0.0651034489274025
+        },
+        "2": {
+          "zero_fraction_exact": 0.04396524234693877,
+          "near_zero_fraction_lt_1e-12": 0.04396524234693877,
+          "zero_entries": 1103,
+          "near_zero_entries": 1103,
+          "total_entries": 25088,
+          "min_nonzero_abs": 1.7746351659297943e-06,
+          "mean_abs_x": 0.05758638679981232
+        },
+        "5": {
+          "zero_fraction_exact": 0.04440369897959184,
+          "near_zero_fraction_lt_1e-12": 0.04440369897959184,
+          "zero_entries": 1114,
+          "near_zero_entries": 1114,
+          "total_entries": 25088,
+          "min_nonzero_abs": 2.2221356630325317e-06,
+          "mean_abs_x": 0.061467673629522324
+        },
+        "10": {
+          "zero_fraction_exact": 0.03105070153061224,
+          "near_zero_fraction_lt_1e-12": 0.03105070153061224,
+          "zero_entries": 779,
+          "near_zero_entries": 779,
+          "total_entries": 25088,
+          "min_nonzero_abs": 3.688037395477295e-06,
+          "mean_abs_x": 0.06305049359798431
+        },
+        "20": {
+          "zero_fraction_exact": 0.026426977040816323,
+          "near_zero_fraction_lt_1e-12": 0.026426977040816323,
+          "zero_entries": 663,
+          "near_zero_entries": 663,
+          "total_entries": 25088,
+          "min_nonzero_abs": 4.434492439031601e-06,
+          "mean_abs_x": 0.06312175840139389
+        },
+        "50": {
+          "zero_fraction_exact": 0.02582908163265306,
+          "near_zero_fraction_lt_1e-12": 0.02582908163265306,
+          "zero_entries": 648,
+          "near_zero_entries": 648,
+          "total_entries": 25088,
+          "min_nonzero_abs": 4.243571311235428e-06,
+          "mean_abs_x": 0.06312211602926254
+        },
+        "100": {
+          "zero_fraction_exact": 0.02582908163265306,
+          "near_zero_fraction_lt_1e-12": 0.02582908163265306,
+          "zero_entries": 648,
+          "near_zero_entries": 648,
+          "total_entries": 25088,
+          "min_nonzero_abs": 4.275701940059662e-06,
+          "mean_abs_x": 0.06312212347984314
+        }
+      }
+    }
+  ],
+  "summary_by_K": {
+    "1": {
+      "zero_fraction_mean": 0.0450281675170068,
+      "zero_fraction_std": 0.007555161710666843,
+      "near_zero_fraction_mean": 0.0450281675170068
+    },
+    "2": {
+      "zero_fraction_mean": 0.05408960459183673,
+      "zero_fraction_std": 0.007403681074925772,
+      "near_zero_fraction_mean": 0.05408960459183673
+    },
+    "5": {
+      "zero_fraction_mean": 0.046662414965986394,
+      "zero_fraction_std": 0.004951202252308843,
+      "near_zero_fraction_mean": 0.046662414965986394
+    },
+    "10": {
+      "zero_fraction_mean": 0.034505208333333336,
+      "zero_fraction_std": 0.003914827138754869,
+      "near_zero_fraction_mean": 0.034505208333333336
+    },
+    "20": {
+      "zero_fraction_mean": 0.02968218537414966,
+      "zero_fraction_std": 0.0034387826495895814,
+      "near_zero_fraction_mean": 0.02968218537414966
+    },
+    "50": {
+      "zero_fraction_mean": 0.028831845238095236,
+      "zero_fraction_std": 0.0033344777473079115,
+      "near_zero_fraction_mean": 0.028831845238095236
+    },
+    "100": {
+      "zero_fraction_mean": 0.028818558673469385,
+      "zero_fraction_std": 0.0033159496306791082,
+      "near_zero_fraction_mean": 0.028818558673469385
+    }
+  },
+  "architecture_note": "Repo constrained state x is linear; ReLU is only inside encoder/decoder MLPs. ReLU degeneracy for delta*ReLU(x)=0 therefore does not apply to the repo model unless ReLU is placed on the constrained state."
+}

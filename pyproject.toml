@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "adaptive-consensus"
 version = "0.1.0"
-description = "Pruning Adaptive Sheaf-ADMM: dynamic edge/channel gating + adaptive halting for multi-agent coordination (PyTorch, MNIST)"
+description = "Adaptive Consensus Networks: sheaf-ADMM consensus network on a fixed 7x7 grid for MNIST (PyTorch)"
 requires-python = ">=3.10"
 dependencies = [
     "torch>=2.0",
@@ -30,5 +30,6 @@ select = ["E", "F", "I", "UP", "B"]
 ignore = ["E501"]
 
 [tool.pytest.ini_options]
+pythonpath = ["."]
 testpaths = ["tests"]
 addopts = "-q"

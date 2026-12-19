@@ -1,0 +1,32 @@
+{
+  "prior_weight": 0.2,
+  "K": 200,
+  "eta": 0.2,
+  "rho": 1.0,
+  "alpha": 1.0,
+  "batch": 64,
+  "rank_delta": 672,
+  "free_dims": 112,
+  "x_free_norm": 3.1974966526031494,
+  "x_sup_norm": 98.54458618164062,
+  "relative_displacement": 30.753834032011728,
+  "projection_norm_on_ker_delta": 95.1094741821289,
+  "projection_effective_rank_gt_1e-3max": 10,
+  "projection_max_possible_rank": 64,
+  "ce_grad_norm_sup": 0.07177925109863281,
+  "ce_grad_norm_free": 497.22003173828125,
+  "ce_node_mean_sup": 0.00020912410400342196,
+  "ce_node_mean_free": 2.4284067153930664,
+  "x_free_metrics": {
+    "pooled_ce": 2.4267418384552,
+    "label_free_acc": 0.203125,
+    "residual": 0.03234371542930603
+  },
+  "x_sup_metrics": {
+    "pooled_ce": 0.00019968696869909763,
+    "label_free_acc": 1.0,
+    "residual": 18.150442123413086
+  },
+  "linearized_spectral_radius_x_free": 4.348172664642334,
+  "linearized_spectral_radius_x_sup": 0.9993689656257629
+}

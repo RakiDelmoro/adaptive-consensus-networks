@@ -1,0 +1,46 @@
+{
+  "device": "cuda",
+  "repo_shape": {
+    "nodes": 49,
+    "d": 16,
+    "k": 8,
+    "edges": 84
+  },
+  "settlement_includes": "K_inf=200 primal-dual steps with identity state map, dense sheaf delta matvecs, plus full SharedDecoder logits+confidence MLP forward and explicit backward to x each step, plus anchor prior term",
+  "timings": {
+    "64": {
+      "batch": 64,
+      "dtype": "torch.float32",
+      "k_inf": 200,
+      "repeats": 5,
+      "seconds_per_settlement_mean": 0.2581108199956361,
+      "seconds_per_settlement_min": 0.24261226001544856,
+      "seconds_per_settlement_max": 0.26955115000600927,
+      "seconds_per_settlement_std": 0.0099421080428529,
+      "seconds_per_step_mean": 0.0012905540999781806
+    },
+    "32": {
+      "batch": 32,
+      "dtype": "torch.float32",
+      "k_inf": 200,
+      "repeats": 5,
+      "seconds_per_settlement_mean": 0.27165501000126824,
+      "seconds_per_settlement_min": 0.24759173998609185,
+      "seconds_per_settlement_max": 0.28516806999687105,
+      "seconds_per_settlement_std": 0.01343772858193474,
+      "seconds_per_step_mean": 0.0013582750500063412
+    }
+  },
+  "projection": {
+    "n_updates_per_epoch_requested": 1875,
+    "per_update_seconds_batch64": 0.2581108199956361,
+    "seconds_per_epoch_1875_updates_batch64": 483.9577874918177,
+    "hours_per_epoch_1875_updates_batch64": 0.13443271874772714,
+    "hours_20_epochs_1_seed_1875_updates_batch64": 2.688654374954543,
+    "hours_20_epochs_3_seeds_1875_updates_batch64": 8.065963124863629,
+    "per_update_seconds_batch32": 0.27165501000126824,
+    "hours_20_epochs_3_seeds_1875_updates_batch32": 8.489219062539632,
+    "batch64_actual_updates_if_60000_samples": 937,
+    "hours_20_epochs_3_seeds_actual_batch64_60000_samples": 4.0308306389318505
+  }
+}

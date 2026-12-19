@@ -1,0 +1,191 @@
+{
+  "device": "cuda",
+  "dtype": "float64",
+  "shapes": {
+    "nodes": 49,
+    "d": 16,
+    "k": 8,
+    "edges": 84,
+    "classes": 10,
+    "batch": 16
+  },
+  "prior_weight": 1.0,
+  "smooth_l1": {
+    "type": "PyTorch smooth_l1_loss/Huber",
+    "delta": 0.001,
+    "well_posed_zero_fraction": 0.0,
+    "well_posed_within_delta_fraction": 0.01490752551020408,
+    "well_posed_min_abs_x": 4.3980600773415095e-06,
+    "well_posed_max_abs_x": 0.9559230559276001,
+    "well_posed_mean_abs_x": 0.1254081512881286,
+    "default_zero_fraction": 0.0,
+    "default_within_delta_fraction": 0.0432079081632653,
+    "default_min_abs_x": 3.447421502755114e-06
+  },
+  "reference": {
+    "description": "default theta with encoder hidden biases shifted for >=1 ReLU margin and decoder biases set +3/-3; exact Phase3 objective/architecture",
+    "well_posed": true
+  },
+  "base": {
+    "J": 4.432243478544983,
+    "relative_stationarity": 5.607948876981116e-16,
+    "relative_constraint": 2.081264237171045e-15,
+    "iterations": 2,
+    "mask_margins": {
+      "min_enc_h1_abs": 0.9999999999999997,
+      "min_enc_h2_abs": 0.9999999999999998,
+      "min_dec_h_abs": 2.525176453274363
+    }
+  },
+  "h1_fd": {
+    "eps": 1e-05,
+    "rows": [
+      {
+        "coordinate": 4298,
+        "category": "encoder",
+        "local": -0.05381015518871509,
+        "fd": -0.05381015517613718,
+        "abs_error": 1.2577910935007708e-11,
+        "relative_error": 2.3374604466083284e-10,
+        "plus_stationarity": 1.28293480804815e-15,
+        "minus_stationarity": 1.2889975694013785e-15,
+        "plus_constraint": 2.011474485150951e-15,
+        "minus_constraint": 2.0095017734620523e-15,
+        "plus_converged": true,
+        "minus_converged": true,
+        "mask_stable": true,
+        "kink_adjacent": false,
+        "plus_iterations": 2,
+        "minus_iterations": 2
+      },
+      {
+        "coordinate": 1022,
+        "category": "encoder",
+        "local": 0.06386697047038725,
+        "fd": 0.06386697046778522,
+        "abs_error": 2.6020297028139794e-12,
+        "relative_error": 4.074139862523234e-11,
+        "plus_stationarity": 5.680238649302021e-16,
+        "minus_stationarity": 5.512517867435758e-16,
+        "plus_constraint": 2.034663633004662e-15,
+        "minus_constraint": 2.0405961384805497e-15,
+        "plus_converged": true,
+        "minus_converged": true,
+        "mask_stable": true,
+        "kink_adjacent": false,
+        "plus_iterations": 2,
+        "minus_iterations": 2
+      },
+      {
+        "coordinate": 9546,
+        "category": "decoder",
+        "local": -0.5153312247908626,
+        "fd": -0.5153312247596631,
+        "abs_error": 3.119948743801615e-11,
+        "relative_error": 6.054259074358781e-11,
+        "plus_stationarity": 1.0681420171892309e-15,
+        "minus_stationarity": 1.068648444270711e-15,
+        "plus_constraint": 2.041514098584e-15,
+        "minus_constraint": 2.048643585190745e-15,
+        "plus_converged": true,
+        "minus_converged": true,
+        "mask_stable": true,
+        "kink_adjacent": false,
+        "plus_iterations": 2,
+        "minus_iterations": 2
+      },
+      {
+        "coordinate": 9740,
+        "category": "decoder",
+        "local": 0.11784631247474742,
+        "fd": 0.1178463124862361,
+        "abs_error": 1.1488685003335775e-11,
+        "relative_error": 9.748871017646479e-11,
+        "plus_stationarity": 1.0553216262374359e-15,
+        "minus_stationarity": 1.0494464281198113e-15,
+        "plus_constraint": 1.9918941372463766e-15,
+        "minus_constraint": 2.0391545877492978e-15,
+        "plus_converged": true,
+        "minus_converged": true,
+        "mask_stable": true,
+        "kink_adjacent": false,
+        "plus_iterations": 2,
+        "minus_iterations": 2
+      },
+      {
+        "coordinate": 30174,
+        "category": "F",
+        "local": -0.00011139657746939725,
+        "fd": -0.00011139662525749826,
+        "abs_error": 4.778810100457623e-11,
+        "relative_error": 4.2899056317111856e-07,
+        "plus_stationarity": 8.965391278632852e-16,
+        "minus_stationarity": 8.903711118510145e-16,
+        "plus_constraint": 2.0342290931408533e-15,
+        "minus_constraint": 2.0290346252905356e-15,
+        "plus_converged": true,
+        "minus_converged": true,
+        "mask_stable": true,
+        "kink_adjacent": false,
+        "plus_iterations": 2,
+        "minus_iterations": 2
+      }
+    ],
+    "excluded": [
+      {
+        "coordinate": 4437,
+        "category": "encoder",
+        "reason": "zero_local_gradient"
+      },
+      {
+        "coordinate": 413,
+        "category": "encoder",
+        "reason": "zero_local_gradient"
+      },
+      {
+        "coordinate": 9631,
+        "category": "decoder",
+        "reason": "zero_local_gradient"
+      },
+      {
+        "coordinate": 9633,
+        "category": "decoder",
+        "reason": "zero_local_gradient"
+      },
+      {
+        "coordinate": 9697,
+        "category": "decoder",
+        "reason": "zero_local_gradient"
+      },
+      {
+        "coordinate": 9611,
+        "category": "decoder",
+        "reason": "zero_local_gradient"
+      },
+      {
+        "coordinate": 9025,
+        "category": "decoder",
+        "reason": "zero_local_gradient"
+      },
+      {
+        "coordinate": 9062,
+        "category": "decoder",
+        "reason": "zero_local_gradient"
+      }
+    ],
+    "valid_count": 5,
+    "kink_adjacent_count": 0,
+    "zero_local_gradient_count": 8,
+    "max_relative_error": 4.2899056317111856e-07,
+    "gate_lt_1e-5": true
+  },
+  "default_diagnostic": {
+    "J": 2.4240413099031675,
+    "relative_stationarity": 0.010767163330677482,
+    "grad_norm": 0.7390350771159726,
+    "directional_step": 1e-05,
+    "directional_fd_plus": -0.7392596751198964,
+    "directional_ratio_to_minus_grad_norm": 1.0003039070957231,
+    "directional_rel_stationarity": 0.010066966036217104
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "arm": "B",
+  "K": 200,
+  "epochs": 5,
+  "train_subset": 10000,
+  "test_subset": 2000,
+  "seed": 0,
+  "batch_size": 64,
+  "eta": 0.2,
+  "rho": 1.0,
+  "alpha": 1.0,
+  "prior_weight": 0.2,
+  "lr_dec": 0.01,
+  "lr_enc": 0.003,
+  "lr_f": 0.001,
+  "prior_qdiag": null,
+  "prior_l1": 0.0,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2824202796712518,
+      "train_acc": 0.9423,
+      "test_acc": 0.096,
+      "test_ce": 2.466927904129028,
+      "last_residual": 8.201044082641602,
+      "time": 129.1759798526764
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.009379681281745433,
+      "train_acc": 1.0,
+      "test_acc": 0.096,
+      "test_ce": 2.5895519580841064,
+      "last_residual": 9.279705047607422,
+      "time": 134.90529656410217
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0063751568712294105,
+      "train_acc": 1.0,
+      "test_acc": 0.096,
+      "test_ce": 2.588490640640259,
+      "last_residual": 10.011293411254883,
+      "time": 133.81083869934082
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.005998809375613928,
+      "train_acc": 1.0,
+      "test_acc": 0.1085,
+      "test_ce": 2.527512798309326,
+      "last_residual": 9.03050422668457,
+      "time": 122.98348331451416
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0046328465383499865,
+      "train_acc": 1.0,
+      "test_acc": 0.1095,
+      "test_ce": 2.5032042865753175,
+      "last_residual": 8.801158905029297,
+      "time": 121.67114973068237
+    }
+  ],
+  "total_time": 642.725795507431,
+  "diag": {
+    "peak_cuda_gb": 0.48158208
+  },
+  "final_test_acc": 0.1095,
+  "final_test_ce": 2.5032042865753175,
+  "checkpoint": "experiments/outputs/phase3_B_smoke.pt"
+}

@@ -18,11 +18,16 @@ solver is trained **end-to-end** by backpropagation through the rounds.
 
 | Metric | Value |
 |---|---|
-| Test accuracy (MNIST) | **96.52%** |
+| Test accuracy (MNIST) | **96.52% (unverified in-repo — no checkpoint/data shipped)** |
+| First in-repo re-measurement | **87.20%** (5 epochs, 10k-train/2k-test subset, existing backprop+ADMM) |
 | Parameters | **31,837** |
-| Agents / edges | 49 / 84 |
+| Agents / edges | 49 / 84 fixed 7x7 grid (no dynamic edge growing/pruning) |
 | ADMM rounds (train / eval) | K=20 / K_eval=100 |
 | Latent / channel dim | d=16 / k=8 |
+
+> The historical 96.52% figure is not reproduced by this repository as shipped
+> (no `checkpoint.pt` or MNIST data is committed). See `notes.md` for the
+> in-repo measurement and the sheaf local-learning study.
 
 ## Architecture
 
@@ -63,9 +68,10 @@ Each round runs three steps, all differentiable so gradients flow end-to-end:
 
 2. **z-update (consensus)** — agents reconcile via the sheaf Laplacian
    `L_s = Bᵀ diag(F) B`. The default `cg_project` mode runs an **unrolled
-   conjugate-gradient** solve with a hard `ker(F)` projection
-   (`z = z_target − (L_s + εI)⁻¹ L_s z_target`, driving `Fz → 0`). A legacy
-   `gd` mode uses plain gradient-descent sheaf diffusion.
+   conjugate-gradient** solve that approximates projection onto `ker(δ)`
+   (`z = z_target − (L_s + εI)⁻¹ L_s z_target`, driving edge consensus
+   `δz = F_i z_i − F_j z_j → 0`, not per-node `Fz → 0`). A legacy `gd` mode
+   uses plain gradient-descent sheaf diffusion.
 
 3. **u-update (dual ascent)** — `u ← u + x − z`, the standard ADMM dual update.
 
@@ -99,12 +105,13 @@ adaptive_consensus/
 ├── graph.py      # 7x7 grid, patchify, sinusoidal reference-frame code
 ├── model.py      # AdaptiveConsensusModel: encoder, restriction maps, ADMM solver
 ├── train.py      # training loop, loss, eval, checkpointing
+├── local_learning.py # explicit local sheaf-AL path (no global backward)
 └── viz.py        # per-epoch consensus-evolution GIF (PIL)
 train_adaptive_consensus.py   # convenience CLI launcher
-tests/test_adaptive_consensus.py
-results/adaptive_consensus/
-├── checkpoint.pt
-└── viz/epoch_020.gif          # the GIF shown above
+tests/                        # existing + local/gradient/phase tests
+experiments/                  # E0/E1 toys, diagnostics, Phase-3 arms
+notes.md                      # findings, negative result, limitations
+results/adaptive_consensus/   # generated at training time (gitignored)
 ```
 
 ## Quickstart
@@ -137,6 +144,13 @@ Training writes a `checkpoint.pt` and one consensus-evolution GIF per epoch to
 | `--d-pos` | 8 | reference-frame code dim (0 = off) |
 | `--edge-energy-weight` | 0.01 | sheaf edge-energy regularizer weight |
 
+## Experiments / sheaf local-learning study
+
+The Phase 0–3 diagnostics are frozen behind `experiments/run_all.py`; see
+`notes.md`. `python -m experiments.run_all --freeze` rebuilds one consolidated
+JSON per phase under `experiments/outputs/phases/` plus
+`experiments/outputs/phase_index.json`.
+
 ## Tests
 
 ```bash
@@ -147,4 +161,5 @@ Covers grid structure, patchify, forward shapes & gradients, convergence log,
 reference-frame code wiring, confidence-weighted vs uniform voting,
 differentiable disagreement signals, the lasso diagonal-prox soft-thresholding
 operator, the CG projection reducing edge energy, and the legacy quadratic+gd
-path.
+path, plus the sheaf local-AL path, finite-difference gradient checks, and the
+E0/phase-2.5/phase-2.75 experiment checks.

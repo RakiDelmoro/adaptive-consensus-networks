@@ -1,0 +1,67 @@
+{
+  "arm": "A",
+  "K": 20,
+  "epochs": 5,
+  "train_subset": 10000,
+  "test_subset": 2000,
+  "seed": 0,
+  "batch_size": 64,
+  "eta": 0.2,
+  "rho": 1.0,
+  "alpha": 1.0,
+  "prior_weight": 0.05,
+  "lr_dec": 0.001,
+  "lr_enc": 0.0001,
+  "lr_f": 0.0001,
+  "prior_qdiag": null,
+  "prior_l1": 0.0,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.180803484916687,
+      "train_acc": 0.4225,
+      "test_acc": 0.802,
+      "test_ce": 0.774290931224823,
+      "time": 94.69690155982971
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8873109746932983,
+      "train_acc": 0.8418,
+      "test_acc": 0.8305,
+      "test_ce": 0.6474957990646363,
+      "time": 95.89184880256653
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.702770689201355,
+      "train_acc": 0.8822,
+      "test_acc": 0.849,
+      "test_ce": 0.629433934211731,
+      "time": 92.10031127929688
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6142193755149842,
+      "train_acc": 0.8953,
+      "test_acc": 0.8455,
+      "test_ce": 0.7456414804458619,
+      "time": 92.5227701663971
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5452020088672638,
+      "train_acc": 0.9122,
+      "test_acc": 0.872,
+      "test_ce": 0.556110701084137,
+      "time": 95.475741147995
+    }
+  ],
+  "total_time": 470.8636338710785,
+  "diag": {
+    "peak_cuda_gb": 0.372447744
+  },
+  "final_test_acc": 0.872,
+  "final_test_ce": 0.556110701084137,
+  "checkpoint": "experiments/outputs/phase3_A_smoke.pt"
+}

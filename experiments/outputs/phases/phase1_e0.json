@@ -1,0 +1,211 @@
+{
+  "phase": "phase1_e0",
+  "e0": {
+    "convention": "r = -(delta x); lambda <- lambda + alpha r; credit = delta^T lambda = +nabla f",
+    "dtype": "float64",
+    "exact_inner_primal_solver": "Cholesky on I + rho*delta^T delta",
+    "grid": {
+      "gh": 7,
+      "gw": 7,
+      "n_nodes": 49,
+      "n_tree_edges": 48,
+      "n_extra_edges": 36,
+      "d": 16,
+      "k": 8
+    },
+    "sign_test": {
+      "passed": true,
+      "lambda": [
+        0.9999999999999858
+      ],
+      "credit": [
+        0.9999999999999858,
+        -0.9999999999999858
+      ],
+      "hand_adjoint": [
+        1.0,
+        -1.0
+      ],
+      "max_abs_credit_error": 1.4210854715202004e-14,
+      "lambda_error": 1.4210854715202004e-14,
+      "x": [
+        0.9999999999999953,
+        1.0000000000000049
+      ],
+      "iterations": 29,
+      "residual_norm": 9.547918011776346e-15,
+      "relative_residual": 4.773959005888173e-15
+    },
+    "tree_gate": {
+      "generic_full_row_rank": {
+        "arm": "generic_full_row_rank",
+        "passed": true,
+        "rank_delta": 384,
+        "edges": 48,
+        "relative_credit_error": 4.051218947835833e-13,
+        "residual_norm": 2.7996344273180562e-11,
+        "relative_residual": 9.598081764794593e-13,
+        "iterations": 267,
+        "converged": true,
+        "credit_norm": 20.09841063860204,
+        "adjoint_norm": 20.098410638602154,
+        "max_rank": 384,
+        "ker_delta_T_dim": 0
+      },
+      "trivial_frozen_P": {
+        "arm": "trivial_frozen_P",
+        "passed": true,
+        "rank_delta": 384,
+        "edges": 48,
+        "relative_credit_error": 2.02966724732311e-13,
+        "residual_norm": 2.8652347630269547e-11,
+        "relative_residual": 9.822981623071858e-13,
+        "iterations": 1160,
+        "converged": true,
+        "credit_norm": 20.063759003755266,
+        "adjoint_norm": 20.063759003755763,
+        "max_rank": 384,
+        "ker_delta_T_dim": 0
+      }
+    },
+    "operator": {
+      "rank_delta": 384,
+      "max_rank": 384,
+      "smallest_nonzero_singular_value": 0.29082854500155686,
+      "stability_alpha_window_at_eta_0.5_rho_0.5": {
+        "eta_required_in_0_2": true,
+        "alpha_min": 0.11873328057715238,
+        "alpha_max": 0.6468777865704746,
+        "alpha_window_nonempty": true
+      },
+      "settings": [
+        {
+          "eta": 0.5,
+          "rho": 0.5,
+          "alpha": 0.5,
+          "dense_stacked_matrix_shape": [
+            1168,
+            1168
+          ],
+          "dense_spectral_radius": 0.9556512981492952,
+          "dense_leading_real": 0.9556512981492952,
+          "dense_leading_imag": 0.0,
+          "dense_leading_is_complex": false,
+          "reduced_spectral_radius_active": 0.9556512981492962,
+          "reduced_spectral_radius_including_gauge": 0.9556512981492962,
+          "reduced_leading_real": 0.9556512981492962,
+          "reduced_leading_imag": 0.0,
+          "reduced_leading_is_complex": false,
+          "reduction_difference": 9.992007221626409e-16,
+          "neutral_gauge_dim": 0,
+          "consensus_mode_count": 400
+        },
+        {
+          "eta": 0.5,
+          "rho": 0.5,
+          "alpha": 0.0,
+          "dense_stacked_matrix_shape": [
+            1168,
+            1168
+          ],
+          "dense_spectral_radius": 1.2020953667493242,
+          "dense_leading_real": -1.2020953667493242,
+          "dense_leading_imag": 0.0,
+          "dense_leading_is_complex": false,
+          "reduced_spectral_radius_active": 1.202095366749318,
+          "reduced_spectral_radius_including_gauge": 1.202095366749318,
+          "reduced_leading_real": -1.202095366749318,
+          "reduced_leading_imag": 0.0,
+          "reduced_leading_is_complex": false,
+          "reduction_difference": 6.217248937900877e-15,
+          "neutral_gauge_dim": 0,
+          "consensus_mode_count": 400
+        },
+        {
+          "eta": 0.5,
+          "rho": 0.1,
+          "alpha": 0.1,
+          "dense_stacked_matrix_shape": [
+            1168,
+            1168
+          ],
+          "dense_spectral_radius": 0.9914684622755241,
+          "dense_leading_real": 0.9914684622755241,
+          "dense_leading_imag": 0.0,
+          "dense_leading_is_complex": false,
+          "reduced_spectral_radius_active": 0.9914684622755315,
+          "reduced_spectral_radius_including_gauge": 0.9914684622755315,
+          "reduced_leading_real": 0.9914684622755315,
+          "reduced_leading_imag": 0.0,
+          "reduced_leading_is_complex": false,
+          "reduction_difference": 7.438494264988549e-15,
+          "neutral_gauge_dim": 0,
+          "consensus_mode_count": 400
+        },
+        {
+          "eta": 0.2,
+          "rho": 1.0,
+          "alpha": 1.0,
+          "dense_stacked_matrix_shape": [
+            1168,
+            1168
+          ],
+          "dense_spectral_radius": 0.8944271909999303,
+          "dense_leading_real": 0.717905675863862,
+          "dense_leading_imag": 0.5334898692219724,
+          "dense_leading_is_complex": true,
+          "reduced_spectral_radius_active": 0.894427190999916,
+          "reduced_spectral_radius_including_gauge": 0.894427190999916,
+          "reduced_leading_real": 0.27632009502158994,
+          "reduced_leading_imag": 0.8506745588574162,
+          "reduced_leading_is_complex": true,
+          "reduction_difference": 1.432187701766452e-14,
+          "neutral_gauge_dim": 0,
+          "consensus_mode_count": 400
+        },
+        {
+          "eta": 0.5,
+          "rho": 1.0,
+          "alpha": 1.0,
+          "dense_stacked_matrix_shape": [
+            1168,
+            1168
+          ],
+          "dense_spectral_radius": 1.5896575891131715,
+          "dense_leading_real": -1.5896575891131715,
+          "dense_leading_imag": 0.0,
+          "dense_leading_is_complex": false,
+          "reduced_spectral_radius_active": 1.5896575891131577,
+          "reduced_spectral_radius_including_gauge": 1.5896575891131577,
+          "reduced_leading_real": -1.5896575891131577,
+          "reduced_leading_imag": 0.0,
+          "reduced_leading_is_complex": false,
+          "reduction_difference": 1.3766765505351941e-14,
+          "neutral_gauge_dim": 0,
+          "consensus_mode_count": 400
+        },
+        {
+          "eta": 0.5,
+          "rho": 1.0,
+          "alpha": 1.13,
+          "dense_stacked_matrix_shape": [
+            1168,
+            1168
+          ],
+          "dense_spectral_radius": 0.9708474624547558,
+          "dense_leading_real": -0.9520953667493225,
+          "dense_leading_imag": 0.18989262220874079,
+          "dense_leading_is_complex": true,
+          "reduced_spectral_radius_active": 0.9708474624547475,
+          "reduced_spectral_radius_including_gauge": 0.9708474624547475,
+          "reduced_leading_real": -0.9520953667493179,
+          "reduced_leading_imag": 0.18989262220872105,
+          "reduced_leading_is_complex": true,
+          "reduction_difference": 8.326672684688674e-15,
+          "neutral_gauge_dim": 0,
+          "consensus_mode_count": 400
+        }
+      ]
+    }
+  }
+}

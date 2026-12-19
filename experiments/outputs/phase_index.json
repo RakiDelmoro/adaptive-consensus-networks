@@ -1,0 +1,87 @@
+{
+  "entry_point": "python -m experiments.run_all --freeze",
+  "phases": {
+    "phase0_inventory": {
+      "output": "experiments/outputs/phases/phase0_inventory.json",
+      "modules": [],
+      "sources": [
+        {
+          "grid": "7x7 = 49 agents, 84 undirected 4-connected edges",
+          "params": 31837,
+          "shape_x_z_u": "(49, B, 16) per-node; u is node consensus dual",
+          "restriction_maps_F": "(84, 2, 8, 16)",
+          "checkpoint_in_repo": false,
+          "claimed_accuracy_96_52_verified_in_repo": false
+        }
+      ]
+    },
+    "phase1_e0": {
+      "output": "experiments/outputs/phases/phase1_e0.json",
+      "modules": [
+        "experiments.e0_linear"
+      ],
+      "sources": [
+        "e0_report.json"
+      ]
+    },
+    "phase2_e1": {
+      "output": "experiments/outputs/phases/phase2_e1.json",
+      "modules": [
+        "experiments.e1_betti_sweep"
+      ],
+      "sources": [
+        "e1_betti_sweep.json"
+      ]
+    },
+    "phase2_5_controls": {
+      "output": "experiments/outputs/phases/phase2_5_controls.json",
+      "modules": [
+        "experiments.a_conditioning",
+        "experiments.b_nonlinear",
+        "experiments.c_acceleration"
+      ],
+      "sources": [
+        "a_conditioning.json",
+        "b_nonlinear.json",
+        "c_acceleration.json"
+      ]
+    },
+    "phase2_75_truncation_toy": {
+      "output": "experiments/outputs/phases/phase2_75_truncation_toy.json",
+      "modules": [
+        "experiments.e_truncation",
+        "experiments.f_tiny_train",
+        "experiments.g_architecture_diag",
+        "experiments.h_gradient_check",
+        "experiments.i_cost_model"
+      ],
+      "sources": [
+        "e_truncation.json",
+        "f_tiny_train.json",
+        "g_architecture_diag.json",
+        "h_gradient_check.json",
+        "i_cost_model.json"
+      ]
+    },
+    "phase3_local_alm": {
+      "output": "experiments/outputs/phases/phase3_local_alm.json",
+      "modules": [
+        "experiments.phase3_step1_fd",
+        "experiments.phase3_stability",
+        "experiments.phase3_absorption",
+        "experiments.phase3_train",
+        "experiments.final_anchor_check"
+      ],
+      "sources": [
+        "phase3_step1_fd.json",
+        "phase3_stability.json",
+        "phase3_absorption.json",
+        "phase3_absorption_Btrained.json",
+        "phase3_A_smoke.json",
+        "phase3_B_smoke.json",
+        "phase3_C_smoke.json",
+        "final_anchor_check.json"
+      ]
+    }
+  }
+}

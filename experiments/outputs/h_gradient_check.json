@@ -1,0 +1,91 @@
+{
+  "scalar_J_definition": "J(theta) = (1/(B*N)) sum_{b,i} [alpha/2||x*_i - t_i(theta)||^2 + beta*CE(W x*_i + b, y_b)], x* constrained minimizer of same bracket s.t. delta_theta*tanh(x)=0",
+  "parameters": {
+    "batch": 16,
+    "n_nodes": 16,
+    "d": 8,
+    "k": 4,
+    "classes": 3,
+    "alpha_anchor": 0.5,
+    "beta_class": 1.0,
+    "fd_eps": 1e-05,
+    "tol": 1e-12,
+    "base_settlement_iterations": 5,
+    "base_relative_residual": 8.692192099452458e-15,
+    "base_relative_constraint_residual": 8.692192099452458e-15,
+    "base_relative_stationarity": 9.447531527903922e-16
+  },
+  "h1_finite_difference": {
+    "coordinates": [
+      {
+        "coordinate": 204,
+        "category": "encoder",
+        "local_gradient": 0.0340220803417712,
+        "finite_difference": 0.03402208034186671,
+        "absolute_error": 9.5513874587283e-14,
+        "relative_error": 2.8074084132282186e-12,
+        "plus_residual": 9.514938679502231e-17,
+        "minus_residual": 9.61072550805038e-17,
+        "plus_iterations": 2,
+        "minus_iterations": 2
+      },
+      {
+        "coordinate": 42,
+        "category": "encoder",
+        "local_gradient": -0.0015560956487321418,
+        "finite_difference": -0.0015560956301285953,
+        "absolute_error": 1.8603546437720442e-11,
+        "relative_error": 1.1955271949567168e-08,
+        "plus_residual": 9.33126564958451e-17,
+        "minus_residual": 9.4268020430987e-17,
+        "plus_iterations": 2,
+        "minus_iterations": 2
+      },
+      {
+        "coordinate": 240,
+        "category": "readout",
+        "local_gradient": 0.08039428337947188,
+        "finite_difference": 0.0803942833860205,
+        "absolute_error": 6.54862275517587e-12,
+        "relative_error": 8.145632350166068e-11,
+        "plus_residual": 9.529556782486546e-17,
+        "minus_residual": 9.243910273422484e-17,
+        "plus_iterations": 2,
+        "minus_iterations": 2
+      },
+      {
+        "coordinate": 241,
+        "category": "readout",
+        "local_gradient": -0.15537709897277885,
+        "finite_difference": -0.15537709896484841,
+        "absolute_error": 7.930434087199956e-12,
+        "relative_error": 5.103991604962382e-11,
+        "plus_residual": 9.239196417470297e-17,
+        "minus_residual": 9.0212005450283e-17,
+        "plus_iterations": 2,
+        "minus_iterations": 2
+      },
+      {
+        "coordinate": 804,
+        "category": "F",
+        "local_gradient": -0.000769403845806606,
+        "finite_difference": -0.0007694038295369409,
+        "absolute_error": 1.626966508565253e-11,
+        "relative_error": 2.114580726150569e-08,
+        "plus_residual": 9.99389128599991e-17,
+        "minus_residual": 9.634822287272056e-17,
+        "plus_iterations": 2,
+        "minus_iterations": 2
+      }
+    ],
+    "max_relative_error": 2.114580726150569e-08,
+    "gate_lt_1e-5": true
+  },
+  "h2_autograd_converged": {
+    "unrolled_newton_steps": 8,
+    "unrolled_relative_residual": 8.228062860383874e-17,
+    "cosine_local_vs_autograd": 0.9999999999999998,
+    "relative_vector_error": 1.2683427747834243e-14,
+    "gate_cos_gt_0.999": true
+  }
+}

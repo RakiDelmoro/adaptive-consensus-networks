@@ -1,0 +1,114 @@
+{
+  "device": "cuda",
+  "dtype": "float64",
+  "topology": {
+    "n_nodes": 49,
+    "edges": 84,
+    "b1": 36,
+    "d": 16,
+    "k": 8
+  },
+  "rank_delta": 672,
+  "convention": "r = -delta*phi(x); lambda <- lambda + alpha r; state credit = J_phi(x)^T delta^T lambda; raw credit = delta^T lambda",
+  "tanh": {
+    "forward_reference": {
+      "iterations": 238,
+      "relative_constraint_residual": 5.765303815501177e-17,
+      "relative_stationarity": 9.445206219121848e-10,
+      "residual_norm": 1.626441464735841e-15,
+      "loss": 346.4730403447717,
+      "definition": "Gauss-Newton KKT solve of min 0.5||x-t||^2 s.t. delta*tanh(x)=0",
+      "j_phi_rank": 672
+    },
+    "settled": {
+      "iterations": 6130,
+      "converged": true,
+      "relative_residual": 9.791407565608561e-11,
+      "residual_norm": 2.7622397314112078e-09,
+      "relative_stationarity": 2.0658967024845263e-11,
+      "loss": 346.28821942031533,
+      "derivative_min": 0.019965183130314257,
+      "derivative_max": 0.9999988229116326,
+      "saturated_fraction_deriv_lt_0.1": 0.01020408163265306,
+      "eta": 0.2,
+      "rho": 1.0,
+      "alpha": 1.0,
+      "tol": 1e-10,
+      "max_iter": 20000
+    },
+    "comparisons": {
+      "x_settled_vs_forward_relative": 0.41492570965184106,
+      "raw_credit_vs_g_forward_relative": 0.4452949322005923,
+      "raw_credit_vs_g_settled_relative": 0.5271245288256263,
+      "state_credit_vs_g_forward_relative": 0.16913131677495175,
+      "state_credit_vs_g_settled_relative": 2.2145780209632033e-11,
+      "g_settled_vs_g_forward_relative": 0.16913131677507057,
+      "raw_credit_norm": 32.41730667212767,
+      "state_credit_norm": 26.316847053569276,
+      "g_forward_norm": 26.323869029638164,
+      "g_settled_norm": 26.31684705356306,
+      "loss_forward": 346.4730403447717,
+      "loss_settled": 346.28821942031533,
+      "loss_settled_minus_forward": -0.18482092445634635,
+      "gate_b_state_credit_matches_g_forward_lt_1e-3": false,
+      "gate_b_raw_credit_matches_g_forward_lt_1e-3": false,
+      "state_credit_matches_g_settled_lt_1e-3": true
+    }
+  },
+  "relu": {
+    "nonnegative_kernel_check": {
+      "lp_status": 0,
+      "lp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "max_sum_nonnegative_kernel": -0.0,
+      "nontrivial_nonnegative_kernel_exists": false,
+      "max_abs_kernel_residual_at_solution": 0.0
+    },
+    "forward_reference": {
+      "definition": "exact constrained minimizer when ker(delta) \u2229 R_+ = {0}: x_forward = min(t, 0), ReLU(x_forward)=0",
+      "residual_norm": 0.0,
+      "relative_residual": 0.0,
+      "loss": 188.82751414035445,
+      "g_forward_norm": 19.433348354843766,
+      "active_unit_fraction": 0.0,
+      "dead_units_fraction": 1.0,
+      "dead_nodes_all_units": 49,
+      "active_jacobian_rank_standard_subgrad": 0,
+      "boundary_zero_units": 397,
+      "delta_boundary_column_rank_at_kink": 397
+    },
+    "settled": {
+      "iterations": 10000,
+      "converged": false,
+      "relative_residual": 0.004035149083138907,
+      "residual_norm": 0.11383500324063,
+      "active_unit_fraction": 0.16326530612244897,
+      "active_units": 128,
+      "dead_units_fraction": 0.836734693877551,
+      "dead_nodes_all_units": 3,
+      "active_jacobian_rank": 128,
+      "x_min": -3.015736295091335,
+      "x_max": 0.04808580891978236,
+      "lambda_norm": 82.49396129027754,
+      "eta": 0.02,
+      "rho": 1.0,
+      "alpha": 0.1,
+      "tol": 1e-10,
+      "max_iter": 10000
+    },
+    "comparisons": {
+      "x_settled_vs_forward_relative": 0.05172396904476163,
+      "raw_credit_vs_g_forward_relative": 6.4719163055328215,
+      "raw_credit_vs_g_settled_relative": 6.232263198940315,
+      "state_credit_vs_g_forward_relative": 2.475553911612472,
+      "state_credit_vs_g_settled_relative": 2.4127328549887572,
+      "g_settled_vs_g_forward_relative": 0.05442955803661711,
+      "raw_credit_norm": 138.80664012433172,
+      "state_credit_norm": 53.17311824569608,
+      "g_forward_norm": 19.433348354843766,
+      "g_settled_norm": 20.07763052002051,
+      "gate_b_state_credit_matches_g_forward_lt_1e-3": false,
+      "gate_b_raw_credit_matches_g_forward_lt_1e-3": false,
+      "state_credit_matches_g_settled_lt_1e-3": false
+    }
+  }
+}

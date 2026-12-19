@@ -1,0 +1,11 @@
+{
+  "phase": "phase0_inventory",
+  "inventory": {
+    "grid": "7x7 = 49 agents, 84 undirected 4-connected edges",
+    "params": 31837,
+    "shape_x_z_u": "(49, B, 16) per-node; u is node consensus dual",
+    "restriction_maps_F": "(84, 2, 8, 16)",
+    "checkpoint_in_repo": false,
+    "claimed_accuracy_96_52_verified_in_repo": false
+  }
+}

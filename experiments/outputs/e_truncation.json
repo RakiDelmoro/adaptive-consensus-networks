@@ -1,0 +1,660 @@
+{
+  "device": "cuda",
+  "dtype": "float64",
+  "topology": {
+    "n_nodes": 49,
+    "edges": 84,
+    "b1": 36,
+    "d": 16,
+    "k": 8
+  },
+  "joint_dynamics": {
+    "eta": 0.2,
+    "rho": 1.0,
+    "alpha": 1.0,
+    "tol": 1e-10
+  },
+  "K_sweep": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50,
+    100,
+    200,
+    500,
+    1000,
+    2000,
+    5000
+  ],
+  "theta_definition": "theta = W in t_i = W u_i, fixed u_i in R^4; theta-gradient = -sum_i credit_i u_i^T",
+  "arms": {
+    "generic": {
+      "rank_delta": 672,
+      "baseline": {
+        "converged": true,
+        "convergence_iterations": 7015,
+        "converged_relative_residual": 9.975877272316563e-12,
+        "converged_residual_norm": 2.8142802117707796e-10,
+        "rows": [
+          {
+            "K_inf": 1,
+            "residual_norm": 7.620110891778731,
+            "relative_residual": 0.270112729854986,
+            "credit_relative_error_vs_g_settled": 1.0,
+            "theta_grad_cosine_vs_exact": 0.0,
+            "theta_grad_angle_deg": 90.0,
+            "x_relative_to_exact": 0.9361747260373706
+          },
+          {
+            "K_inf": 2,
+            "residual_norm": 8.106007827624692,
+            "relative_residual": 0.28733648809597523,
+            "credit_relative_error_vs_g_settled": 0.7459285917644257,
+            "theta_grad_cosine_vs_exact": 0.6959841685489359,
+            "theta_grad_angle_deg": 45.894305306944595,
+            "x_relative_to_exact": 0.9428772198107662
+          },
+          {
+            "K_inf": 5,
+            "residual_norm": 5.748443320551492,
+            "relative_residual": 0.20376707633035207,
+            "credit_relative_error_vs_g_settled": 0.6003542234633015,
+            "theta_grad_cosine_vs_exact": 0.8953639957495707,
+            "theta_grad_angle_deg": 26.44477775919875,
+            "x_relative_to_exact": 0.9352283203958298
+          },
+          {
+            "K_inf": 10,
+            "residual_norm": 3.738519593366658,
+            "relative_residual": 0.13252060860034304,
+            "credit_relative_error_vs_g_settled": 0.4685077455257519,
+            "theta_grad_cosine_vs_exact": 0.8824049605982653,
+            "theta_grad_angle_deg": 28.066152731034606,
+            "x_relative_to_exact": 0.8494545451545167
+          },
+          {
+            "K_inf": 20,
+            "residual_norm": 2.0488080820093804,
+            "relative_residual": 0.07262481502435612,
+            "credit_relative_error_vs_g_settled": 0.3307419019209939,
+            "theta_grad_cosine_vs_exact": 0.9536052052385479,
+            "theta_grad_angle_deg": 17.52127919603018,
+            "x_relative_to_exact": 0.6906340571168385
+          },
+          {
+            "K_inf": 50,
+            "residual_norm": 0.5768589333626887,
+            "relative_residual": 0.02044811990858831,
+            "credit_relative_error_vs_g_settled": 0.2134535068732946,
+            "theta_grad_cosine_vs_exact": 0.974254067300402,
+            "theta_grad_angle_deg": 13.029512023733604,
+            "x_relative_to_exact": 0.4717908520318048
+          },
+          {
+            "K_inf": 100,
+            "residual_norm": 0.2961429276655246,
+            "relative_residual": 0.010497481697449459,
+            "credit_relative_error_vs_g_settled": 0.16451026270622057,
+            "theta_grad_cosine_vs_exact": 0.9836480544432625,
+            "theta_grad_angle_deg": 10.375664619903484,
+            "x_relative_to_exact": 0.3679658679043999
+          },
+          {
+            "K_inf": 200,
+            "residual_norm": 0.29423726003689954,
+            "relative_residual": 0.010429930832025761,
+            "credit_relative_error_vs_g_settled": 0.059177524983558445,
+            "theta_grad_cosine_vs_exact": 0.9978420130676972,
+            "theta_grad_angle_deg": 3.7647848879277683,
+            "x_relative_to_exact": 0.13975703200044798
+          },
+          {
+            "K_inf": 500,
+            "residual_norm": 0.01596714988444962,
+            "relative_residual": 0.0005659931337673305,
+            "credit_relative_error_vs_g_settled": 0.009852162262765123,
+            "theta_grad_cosine_vs_exact": 0.9999268097589199,
+            "theta_grad_angle_deg": 0.6932132704003752,
+            "x_relative_to_exact": 0.02180639380076076
+          },
+          {
+            "K_inf": 1000,
+            "residual_norm": 0.0025218738177010904,
+            "relative_residual": 8.9393741235969e-05,
+            "credit_relative_error_vs_g_settled": 0.001884654351162712,
+            "theta_grad_cosine_vs_exact": 0.9999975917700532,
+            "theta_grad_angle_deg": 0.12574383272962514,
+            "x_relative_to_exact": 0.004150936320184612
+          },
+          {
+            "K_inf": 2000,
+            "residual_norm": 0.00014815021959246858,
+            "relative_residual": 5.251532531621237e-06,
+            "credit_relative_error_vs_g_settled": 0.000113574919773807,
+            "theta_grad_cosine_vs_exact": 0.9999999925131124,
+            "theta_grad_angle_deg": 0.007011134292817377,
+            "x_relative_to_exact": 0.0002499634819388603
+          },
+          {
+            "K_inf": 5000,
+            "residual_norm": 5.158302624639857e-08,
+            "relative_residual": 1.8284815314995675e-09,
+            "credit_relative_error_vs_g_settled": 3.879185632779908e-08,
+            "theta_grad_cosine_vs_exact": 0.9999999999999992,
+            "theta_grad_angle_deg": 2.2588727439225506e-06,
+            "x_relative_to_exact": 8.53113327397139e-08
+          }
+        ]
+      },
+      "baseline_crossings": {
+        "cos_gt_0.99": 200,
+        "cos_gt_0.95": 20,
+        "cos_gt_0.9": 20
+      },
+      "anderson_m10": {
+        "m": 10,
+        "converged": false,
+        "convergence_iterations": 5000,
+        "x_relative_diff_vs_baseline": 0.46167333956545586,
+        "lambda_relative_diff_vs_baseline": 0.746386886986648,
+        "rows": [
+          {
+            "K_inf": 1,
+            "residual_norm": 7.620110891778731,
+            "relative_residual": 0.270112729854986,
+            "credit_relative_error_vs_g_settled": 1.0,
+            "theta_grad_cosine_vs_exact": 0.0,
+            "theta_grad_angle_deg": 90.0,
+            "x_relative_to_exact": 0.9361747260373706
+          },
+          {
+            "K_inf": 2,
+            "residual_norm": 7.660475866578271,
+            "relative_residual": 0.27154356120225615,
+            "credit_relative_error_vs_g_settled": 0.9136534719451326,
+            "theta_grad_cosine_vs_exact": 0.7066964875795839,
+            "theta_grad_angle_deg": 45.033235824824516,
+            "x_relative_to_exact": 0.9300637740274089
+          },
+          {
+            "K_inf": 5,
+            "residual_norm": 3.873529545667584,
+            "relative_residual": 0.1373063534919219,
+            "credit_relative_error_vs_g_settled": 0.5611181364216324,
+            "theta_grad_cosine_vs_exact": 0.865787305002674,
+            "theta_grad_angle_deg": 30.0272728689599,
+            "x_relative_to_exact": 0.8301861665155866
+          },
+          {
+            "K_inf": 10,
+            "residual_norm": 2.291024247426558,
+            "relative_residual": 0.08121073596238708,
+            "credit_relative_error_vs_g_settled": 0.39876673259712675,
+            "theta_grad_cosine_vs_exact": 0.9279989191973025,
+            "theta_grad_angle_deg": 21.874998922753296,
+            "x_relative_to_exact": 0.7171331734665742
+          },
+          {
+            "K_inf": 20,
+            "residual_norm": 1.272070151073549,
+            "relative_residual": 0.045091514540061384,
+            "credit_relative_error_vs_g_settled": 0.2864549091968061,
+            "theta_grad_cosine_vs_exact": 0.9654682358194259,
+            "theta_grad_angle_deg": 15.100966626282872,
+            "x_relative_to_exact": 0.629968348984953
+          },
+          {
+            "K_inf": 50,
+            "residual_norm": 0.8120053017421623,
+            "relative_residual": 0.02878343528398431,
+            "credit_relative_error_vs_g_settled": 0.26887277161674045,
+            "theta_grad_cosine_vs_exact": 0.9665336624804333,
+            "theta_grad_angle_deg": 14.86484589825139,
+            "x_relative_to_exact": 0.5428746624974955
+          },
+          {
+            "K_inf": 100,
+            "residual_norm": 0.35814210561781645,
+            "relative_residual": 0.012695188193233732,
+            "credit_relative_error_vs_g_settled": 0.20278315784671394,
+            "theta_grad_cosine_vs_exact": 0.9760804838838687,
+            "theta_grad_angle_deg": 12.556925647709665,
+            "x_relative_to_exact": 0.447895306782554
+          },
+          {
+            "K_inf": 200,
+            "residual_norm": 0.2429546428820173,
+            "relative_residual": 0.008612098006422361,
+            "credit_relative_error_vs_g_settled": 0.16796876375134645,
+            "theta_grad_cosine_vs_exact": 0.9835915887709,
+            "theta_grad_angle_deg": 10.393612731588362,
+            "x_relative_to_exact": 0.38031260923064314
+          },
+          {
+            "K_inf": 500,
+            "residual_norm": 0.17923921398178067,
+            "relative_residual": 0.00635355496439232,
+            "credit_relative_error_vs_g_settled": 0.18126010896168307,
+            "theta_grad_cosine_vs_exact": 0.9815445027024263,
+            "theta_grad_angle_deg": 11.024799614013723,
+            "x_relative_to_exact": 0.4162531155538725
+          },
+          {
+            "K_inf": 1000,
+            "residual_norm": 0.15430958724564597,
+            "relative_residual": 0.005469865786164188,
+            "credit_relative_error_vs_g_settled": 0.19487306305917398,
+            "theta_grad_cosine_vs_exact": 0.9795610785870369,
+            "theta_grad_angle_deg": 11.60403724018807,
+            "x_relative_to_exact": 0.45679576865659294
+          },
+          {
+            "K_inf": 2000,
+            "residual_norm": 0.14142800309317655,
+            "relative_residual": 0.005013247777621265,
+            "credit_relative_error_vs_g_settled": 0.2016264518132959,
+            "theta_grad_cosine_vs_exact": 0.9787410203158795,
+            "theta_grad_angle_deg": 11.83535374974455,
+            "x_relative_to_exact": 0.46458966002871327
+          },
+          {
+            "K_inf": 5000,
+            "residual_norm": 0.15273833547031804,
+            "relative_residual": 0.005414169076188325,
+            "credit_relative_error_vs_g_settled": 0.20287534826579767,
+            "theta_grad_cosine_vs_exact": 0.9800534324677929,
+            "theta_grad_angle_deg": 11.462946379654811,
+            "x_relative_to_exact": 0.46167333956545586
+          }
+        ]
+      },
+      "anderson_crossings": {
+        "cos_gt_0.99": null,
+        "cos_gt_0.95": 20,
+        "cos_gt_0.9": 10
+      }
+    },
+    "trivial_P": {
+      "rank_delta": 384,
+      "baseline": {
+        "converged": true,
+        "convergence_iterations": 300,
+        "converged_relative_residual": 9.985452971560736e-13,
+        "converged_residual_norm": 2.8169815983417163e-11,
+        "rows": [
+          {
+            "K_inf": 1,
+            "residual_norm": 7.202144010636155,
+            "relative_residual": 0.2552969119675848,
+            "credit_relative_error_vs_g_settled": 1.0,
+            "theta_grad_cosine_vs_exact": 0.0,
+            "theta_grad_angle_deg": 90.0,
+            "x_relative_to_exact": 0.8295091373928929
+          },
+          {
+            "K_inf": 2,
+            "residual_norm": 7.500820335593423,
+            "relative_residual": 0.2658841958828758,
+            "credit_relative_error_vs_g_settled": 0.6016812753045025,
+            "theta_grad_cosine_vs_exact": 0.7872861174470528,
+            "theta_grad_angle_deg": 38.06738666955967,
+            "x_relative_to_exact": 0.7003866654555342
+          },
+          {
+            "K_inf": 5,
+            "residual_norm": 5.26999385365026,
+            "relative_residual": 0.18680731111987656,
+            "credit_relative_error_vs_g_settled": 0.5742588101605297,
+            "theta_grad_cosine_vs_exact": 0.9247836890444212,
+            "theta_grad_angle_deg": 22.364240276272938,
+            "x_relative_to_exact": 0.4273523577349126
+          },
+          {
+            "K_inf": 10,
+            "residual_norm": 3.6802078447219846,
+            "relative_residual": 0.13045361169797198,
+            "credit_relative_error_vs_g_settled": 0.46495789333490345,
+            "theta_grad_cosine_vs_exact": 0.8564418800304833,
+            "theta_grad_angle_deg": 31.08060560524854,
+            "x_relative_to_exact": 0.22154144054040278
+          },
+          {
+            "K_inf": 20,
+            "residual_norm": 1.8610308418851704,
+            "relative_residual": 0.0659686096679081,
+            "credit_relative_error_vs_g_settled": 0.2070087387768364,
+            "theta_grad_cosine_vs_exact": 0.9828482328667891,
+            "theta_grad_angle_deg": 10.6271000777788,
+            "x_relative_to_exact": 0.08203462074038784
+          },
+          {
+            "K_inf": 50,
+            "residual_norm": 0.06838561850887838,
+            "relative_residual": 0.002424088882772544,
+            "credit_relative_error_vs_g_settled": 0.00787098740381891,
+            "theta_grad_cosine_vs_exact": 0.9999604327026251,
+            "theta_grad_angle_deg": 0.5096913412287808,
+            "x_relative_to_exact": 0.0025547908804769005
+          },
+          {
+            "K_inf": 100,
+            "residual_norm": 0.00040568072871762824,
+            "relative_residual": 1.4380306355082435e-05,
+            "credit_relative_error_vs_g_settled": 4.8161650562461834e-05,
+            "theta_grad_cosine_vs_exact": 0.9999999990026613,
+            "theta_grad_angle_deg": 0.00255893324411573,
+            "x_relative_to_exact": 1.917486390614359e-05
+          },
+          {
+            "K_inf": 200,
+            "residual_norm": 5.988725184969203e-08,
+            "relative_residual": 2.1228443142587134e-09,
+            "credit_relative_error_vs_g_settled": 1.054583752657304e-08,
+            "theta_grad_cosine_vs_exact": 0.9999999999999999,
+            "theta_grad_angle_deg": 8.537736462515939e-07,
+            "x_relative_to_exact": 1.986226548982914e-09
+          },
+          {
+            "K_inf": 500,
+            "residual_norm": 2.8169815983417163e-11,
+            "relative_residual": 9.985452971560736e-13,
+            "credit_relative_error_vs_g_settled": 3.499101774181925e-12,
+            "theta_grad_cosine_vs_exact": 1.0,
+            "theta_grad_angle_deg": 0.0,
+            "x_relative_to_exact": 0.0
+          },
+          {
+            "K_inf": 1000,
+            "residual_norm": 2.8169815983417163e-11,
+            "relative_residual": 9.985452971560736e-13,
+            "credit_relative_error_vs_g_settled": 3.499101774181925e-12,
+            "theta_grad_cosine_vs_exact": 1.0,
+            "theta_grad_angle_deg": 0.0,
+            "x_relative_to_exact": 0.0
+          },
+          {
+            "K_inf": 2000,
+            "residual_norm": 2.8169815983417163e-11,
+            "relative_residual": 9.985452971560736e-13,
+            "credit_relative_error_vs_g_settled": 3.499101774181925e-12,
+            "theta_grad_cosine_vs_exact": 1.0,
+            "theta_grad_angle_deg": 0.0,
+            "x_relative_to_exact": 0.0
+          },
+          {
+            "K_inf": 5000,
+            "residual_norm": 2.8169815983417163e-11,
+            "relative_residual": 9.985452971560736e-13,
+            "credit_relative_error_vs_g_settled": 3.499101774181925e-12,
+            "theta_grad_cosine_vs_exact": 1.0,
+            "theta_grad_angle_deg": 0.0,
+            "x_relative_to_exact": 0.0
+          }
+        ]
+      },
+      "baseline_crossings": {
+        "cos_gt_0.99": 50,
+        "cos_gt_0.95": 20,
+        "cos_gt_0.9": 5
+      },
+      "anderson_m10": {
+        "m": 10,
+        "converged": true,
+        "convergence_iterations": 200,
+        "x_relative_diff_vs_baseline": 4.5772456414420565e-12,
+        "lambda_relative_diff_vs_baseline": 1.2852342606582026e-11,
+        "rows": [
+          {
+            "K_inf": 1,
+            "residual_norm": 7.202144010636155,
+            "relative_residual": 0.2552969119675848,
+            "credit_relative_error_vs_g_settled": 1.0,
+            "theta_grad_cosine_vs_exact": 0.0,
+            "theta_grad_angle_deg": 90.0,
+            "x_relative_to_exact": 0.8295091373928929
+          },
+          {
+            "K_inf": 2,
+            "residual_norm": 7.22128985528988,
+            "relative_residual": 0.2559755814040594,
+            "credit_relative_error_vs_g_settled": 0.8684711009992909,
+            "theta_grad_cosine_vs_exact": 0.7991350713797087,
+            "theta_grad_angle_deg": 36.95241304969536,
+            "x_relative_to_exact": 0.7953949201181822
+          },
+          {
+            "K_inf": 5,
+            "residual_norm": 2.596786020121486,
+            "relative_residual": 0.09204918021613573,
+            "credit_relative_error_vs_g_settled": 0.29630839670528925,
+            "theta_grad_cosine_vs_exact": 0.9411936774466025,
+            "theta_grad_angle_deg": 19.74700505309512,
+            "x_relative_to_exact": 0.5499970827476373
+          },
+          {
+            "K_inf": 10,
+            "residual_norm": 1.4033226260326566,
+            "relative_residual": 0.049744066821115145,
+            "credit_relative_error_vs_g_settled": 0.13645809113932977,
+            "theta_grad_cosine_vs_exact": 0.9894453869878307,
+            "theta_grad_angle_deg": 8.331851348217567,
+            "x_relative_to_exact": 0.2514373033385487
+          },
+          {
+            "K_inf": 20,
+            "residual_norm": 0.3086186414106892,
+            "relative_residual": 0.01093971267603423,
+            "credit_relative_error_vs_g_settled": 0.037882778572241996,
+            "theta_grad_cosine_vs_exact": 0.9992296661014355,
+            "theta_grad_angle_deg": 2.249080593455823,
+            "x_relative_to_exact": 0.043174762238573916
+          },
+          {
+            "K_inf": 50,
+            "residual_norm": 0.00254059527329263,
+            "relative_residual": 9.005736720526368e-05,
+            "credit_relative_error_vs_g_settled": 0.00030805960774262333,
+            "theta_grad_cosine_vs_exact": 0.9999999379323676,
+            "theta_grad_angle_deg": 0.02018692744191204,
+            "x_relative_to_exact": 0.0003447358823820704
+          },
+          {
+            "K_inf": 100,
+            "residual_norm": 1.7883017858684372e-06,
+            "relative_residual": 6.339055744013135e-08,
+            "credit_relative_error_vs_g_settled": 1.7689089916768854e-07,
+            "theta_grad_cosine_vs_exact": 0.9999999999999822,
+            "theta_grad_angle_deg": 1.079947731352768e-05,
+            "x_relative_to_exact": 1.7614417804344374e-07
+          },
+          {
+            "K_inf": 200,
+            "residual_norm": 5.177323651735921e-11,
+            "relative_residual": 1.835223981349092e-12,
+            "credit_relative_error_vs_g_settled": 6.5757805718113815e-12,
+            "theta_grad_cosine_vs_exact": 1.0,
+            "theta_grad_angle_deg": 0.0,
+            "x_relative_to_exact": 4.5772456414420565e-12
+          },
+          {
+            "K_inf": 500,
+            "residual_norm": 5.177323651735921e-11,
+            "relative_residual": 1.835223981349092e-12,
+            "credit_relative_error_vs_g_settled": 6.5757805718113815e-12,
+            "theta_grad_cosine_vs_exact": 1.0,
+            "theta_grad_angle_deg": 0.0,
+            "x_relative_to_exact": 4.5772456414420565e-12
+          },
+          {
+            "K_inf": 1000,
+            "residual_norm": 5.177323651735921e-11,
+            "relative_residual": 1.835223981349092e-12,
+            "credit_relative_error_vs_g_settled": 6.5757805718113815e-12,
+            "theta_grad_cosine_vs_exact": 1.0,
+            "theta_grad_angle_deg": 0.0,
+            "x_relative_to_exact": 4.5772456414420565e-12
+          },
+          {
+            "K_inf": 2000,
+            "residual_norm": 5.177323651735921e-11,
+            "relative_residual": 1.835223981349092e-12,
+            "credit_relative_error_vs_g_settled": 6.5757805718113815e-12,
+            "theta_grad_cosine_vs_exact": 1.0,
+            "theta_grad_angle_deg": 0.0,
+            "x_relative_to_exact": 4.5772456414420565e-12
+          },
+          {
+            "K_inf": 5000,
+            "residual_norm": 5.177323651735921e-11,
+            "relative_residual": 1.835223981349092e-12,
+            "credit_relative_error_vs_g_settled": 6.5757805718113815e-12,
+            "theta_grad_cosine_vs_exact": 1.0,
+            "theta_grad_angle_deg": 0.0,
+            "x_relative_to_exact": 4.5772456414420565e-12
+          }
+        ]
+      },
+      "anderson_crossings": {
+        "cos_gt_0.99": 20,
+        "cos_gt_0.95": 10,
+        "cos_gt_0.9": 5
+      }
+    }
+  },
+  "hybrid": [
+    {
+      "primal_steps_per_dual": 1,
+      "eta": 0.2,
+      "rho": 0.5,
+      "alpha": 1.0,
+      "outer_iterations": 6110,
+      "total_primal_steps": 6110,
+      "converged": true,
+      "relative_residual": 9.92665059634623e-11,
+      "residual_norm": 2.8003929458900127e-09
+    },
+    {
+      "primal_steps_per_dual": 1,
+      "eta": 0.2,
+      "rho": 1.0,
+      "alpha": 1.0,
+      "outer_iterations": 8000,
+      "total_primal_steps": 8000,
+      "converged": false,
+      "relative_residual": 0.3476737492821593,
+      "residual_norm": 9.808173517452703
+    },
+    {
+      "primal_steps_per_dual": 1,
+      "eta": 0.2,
+      "rho": 2.0,
+      "alpha": 1.0,
+      "outer_iterations": 8000,
+      "total_primal_steps": 8000,
+      "converged": false,
+      "relative_residual": 0.6212341716182073,
+      "residual_norm": 17.525546759808353
+    },
+    {
+      "primal_steps_per_dual": 2,
+      "eta": 0.2,
+      "rho": 0.5,
+      "alpha": 1.0,
+      "outer_iterations": 6170,
+      "total_primal_steps": 12340,
+      "converged": true,
+      "relative_residual": 9.961514908014071e-11,
+      "residual_norm": 2.8102284660899348e-09
+    },
+    {
+      "primal_steps_per_dual": 2,
+      "eta": 0.2,
+      "rho": 1.0,
+      "alpha": 1.0,
+      "outer_iterations": 6090,
+      "total_primal_steps": 12180,
+      "converged": true,
+      "relative_residual": 9.778079122340064e-11,
+      "residual_norm": 2.7584796636878076e-09
+    },
+    {
+      "primal_steps_per_dual": 2,
+      "eta": 0.2,
+      "rho": 2.0,
+      "alpha": 1.0,
+      "outer_iterations": 8000,
+      "total_primal_steps": 16000,
+      "converged": false,
+      "relative_residual": 0.15160157245926414,
+      "residual_norm": 4.276809886478947
+    },
+    {
+      "primal_steps_per_dual": 5,
+      "eta": 0.2,
+      "rho": 0.5,
+      "alpha": 1.0,
+      "outer_iterations": 3000,
+      "total_primal_steps": 15000,
+      "converged": false,
+      "relative_residual": 0.001333445708553489,
+      "residual_norm": 0.03761764272568396
+    },
+    {
+      "primal_steps_per_dual": 5,
+      "eta": 0.2,
+      "rho": 1.0,
+      "alpha": 1.0,
+      "outer_iterations": 3000,
+      "total_primal_steps": 15000,
+      "converged": false,
+      "relative_residual": 3.8252683205667214e-07,
+      "residual_norm": 1.079140876077024e-05
+    },
+    {
+      "primal_steps_per_dual": 5,
+      "eta": 0.2,
+      "rho": 2.0,
+      "alpha": 1.0,
+      "outer_iterations": 3000,
+      "total_primal_steps": 15000,
+      "converged": false,
+      "relative_residual": 0.434085233959567,
+      "residual_norm": 12.245915329616063
+    },
+    {
+      "primal_steps_per_dual": 10,
+      "eta": 0.2,
+      "rho": 0.5,
+      "alpha": 1.0,
+      "outer_iterations": 3000,
+      "total_primal_steps": 30000,
+      "converged": false,
+      "relative_residual": 0.003981352524427423,
+      "residual_norm": 0.11231735635594718
+    },
+    {
+      "primal_steps_per_dual": 10,
+      "eta": 0.2,
+      "rho": 1.0,
+      "alpha": 1.0,
+      "outer_iterations": 3000,
+      "total_primal_steps": 30000,
+      "converged": false,
+      "relative_residual": 0.0024602754986500063,
+      "residual_norm": 0.06940647386039218
+    },
+    {
+      "primal_steps_per_dual": 10,
+      "eta": 0.2,
+      "rho": 2.0,
+      "alpha": 1.0,
+      "outer_iterations": 3000,
+      "total_primal_steps": 30000,
+      "converged": false,
+      "relative_residual": 0.08786673086889497,
+      "residual_norm": 2.4787955505781496
+    }
+  ]
+}
